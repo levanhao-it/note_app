@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note App - Quản lý ghi chú</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar - Folders -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>📁 Thư mục</h2>
+                <button id="addFolderBtn" class="icon-btn" title="Thêm thư mục">+</button>
+            </div>
+            <div id="folderList" class="folder-list"></div>
+        </aside>
+
+        <!-- Middle - Notes List -->
+        <section class="notes-section">
+            <div class="notes-header">
+                <h2 id="folderTitle">Chọn thư mục</h2>
+                <button id="addNoteBtn" class="icon-btn" title="Tạo note mới" disabled>+</button>
+            </div>
+            <div id="notesList" class="notes-list">
+                <p class="empty-message">Chọn một thư mục để xem ghi chú</p>
+            </div>
+        </section>
+
+        <!-- Right - Note Editor -->
+        <main class="editor-section">
+            <div id="noteEditor" class="note-editor hidden">
+                <input type="text" id="noteTitle" class="note-title-input" placeholder="Tiêu đề ghi chú...">
+                <textarea id="noteContent" class="note-content-input" placeholder="Bắt đầu viết ghi chú của bạn...">
+                </textarea>
+                <div class="note-meta">
+                    <span id="noteMeta"></span>
+                    <button id="deleteNoteBtn" class="btn-danger">🗑️ Xóa</button>
+                </div>
+            </div>
+            <div id="emptyEditor" class="empty-editor">
+                <h3>✏️ Chọn hoặc tạo ghi chú mới</h3>
+                <p>Ghi chú của bạn sẽ hiển thị ở đây</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle" title="Chế độ tối">🌙</button>
+
+    <script src="toast.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

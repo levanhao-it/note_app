@@ -1,0 +1,28 @@
+{
+    "name": "note-app",
+    "version": "1.2.0",
+    "description": "Simple note taking app with folder structure and nested folders support",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "nodemon server.js"
+    },
+    "keywords": [
+        "note",
+        "app",
+        "express"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.18.2",
+        "cors": "^2.8.5",
+        "express-validator": "^7.0.1",
+        "express-rate-limit": "^7.1.5",
+        "dompurify": "^3.0.8",
+        "jsdom": "^23.2.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
